@@ -29,10 +29,34 @@ export function NirvaecoPage() {
       lerp: reducedMotion ? 1 : 0.095,
       smoothWheel: !reducedMotion,
       wheelMultiplier: 1,
-      anchors: true,
+      anchors: false,
       autoRaf: false,
     });
     setLenisInstance(lenis);
+
+    if (window.location.hash) {
+      const target = document.getElementById(window.location.hash.slice(1));
+      if (target) {
+        lenis.scrollTo(target, { immediate: true });
+      }
+      window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
+    }
+
+    const onAnchorClick = (e: MouseEvent) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) {
+        return;
+      }
+      const target = e.target as HTMLElement | null;
+      const anchor = target?.closest<HTMLAnchorElement>('a[href^="#"]');
+      if (!anchor) return;
+      const hash = anchor.getAttribute("href");
+      if (!hash || hash === "#") return;
+      const el = document.getElementById(hash.slice(1));
+      if (!el) return;
+      e.preventDefault();
+      lenis.scrollTo(hash === "#home" ? 0 : el, { duration: reducedMotion ? 0 : 0.95 });
+    };
+    document.addEventListener("click", onAnchorClick);
 
     const secs = [...document.querySelectorAll<HTMLElement>(".s:not(.prod)")];
     const io = new IntersectionObserver(
@@ -242,6 +266,7 @@ export function NirvaecoPage() {
       lenis.destroy();
       io.disconnect();
       tiltCleanups.forEach((fn) => fn());
+      document.removeEventListener("click", onAnchorClick);
       window.removeEventListener("resize", measure);
       window.removeEventListener("scroll", onNativeScroll);
     };
@@ -257,9 +282,9 @@ export function NirvaecoPage() {
       <BenefitsSection />
       <CycleSection />
       <WhySection />
-      <KitchenSection />
       <TestimonialsSection />
       <FaqSection />
+      <KitchenSection />
       <Footer />
     </>
   );

@@ -1,7 +1,16 @@
-import type { CSSProperties } from "react";
+"use client";
+
+import { useState, type CSSProperties, type MouseEvent } from "react";
 import { FAQS } from "@/data/site";
 
 export function FaqSection() {
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  const handleToggle = (index: number, e: MouseEvent<HTMLElement>) => {
+    e.preventDefault();
+    setActiveIndex((prev) => (prev === index ? -1 : index));
+  };
+
   return (
     <section className="s faq" id="faq" aria-labelledby="faq-heading">
       <div className="wrap">
@@ -31,9 +40,9 @@ export function FaqSection() {
               key={item.question}
               className="faq-item rv"
               style={{ "--d": `${0.06 + i * 0.04}s` } as CSSProperties}
-              open={i === 0}
+              open={i === activeIndex}
             >
-              <summary>
+              <summary onClick={(e) => handleToggle(i, e)}>
                 <span className="faq-num mono">0{i + 1}</span>
                 <span className="faq-q">{item.question}</span>
               </summary>
