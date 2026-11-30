@@ -41,10 +41,10 @@ export function Footer() {
                 <a href="#home">Home</a>
               </li>
               <li>
-                <a href="#story">Story</a>
+                <a href="#story">About</a>
               </li>
               <li>
-                <a href="#hs">The range</a>
+                <a href="#hs">Products</a>
               </li>
               <li>
                 <a href="#benefits">Benefits</a>

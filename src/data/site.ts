@@ -64,10 +64,11 @@ export interface FaqItem {
 }
 
 export const NAV_LINKS = [
-  { href: "#story", label: "Story" },
-  { href: "#hs", label: "Range" },
+  { href: "#story", label: "About" },
+  { href: "#hs", label: "Products" },
   { href: "#benefits", label: "Benefits" },
   { href: "#why", label: "Quality" },
+  { href: "#testimonials", label: "Testimonials" },
   { href: "#faq", label: "FAQ" },
 ] as const;
 
