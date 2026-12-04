@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { CONTACT_INFO, PRODUCTS } from "@/data/site";
 
@@ -15,12 +16,12 @@ export function Footer() {
       <div className="wrap">
         <div className="ft-top">
           <div className="ft-brand">
-            <a className="ft-logo" href="#home">
+            <a className="ft-logo" href="/#home">
               <img
                 id="ft-logo"
-                src="/images/logo.webp"
-                width={66}
-                height={44}
+                src="/images/nirvaeco-transparent.png"
+                width={96}
+                height={64}
                 alt="NIRVAECO"
               />
             </a>
@@ -38,25 +39,25 @@ export function Footer() {
             <p className="mono ft-hd">Explore</p>
             <ul className="ft-list" role="list">
               <li>
-                <a href="#home">Home</a>
+                <a href="/#home">Home</a>
               </li>
               <li>
-                <a href="#story">About</a>
+                <a href="/#story">About</a>
               </li>
               <li>
-                <a href="#hs">Products</a>
+                <a href="/#hs">Products</a>
               </li>
               <li>
-                <a href="#benefits">Benefits</a>
+                <a href="/#benefits">Benefits</a>
               </li>
               <li>
-                <a href="#why">Quality</a>
+                <a href="/#why">Quality</a>
               </li>
               <li>
-                <a href="#testimonials">Testimonials</a>
+                <a href="/#testimonials">Testimonials</a>
               </li>
               <li>
-                <a href="#faq">FAQ</a>
+                <a href="/#faq">FAQ</a>
               </li>
             </ul>
           </div>
@@ -97,7 +98,10 @@ export function Footer() {
             © 2024–<span id="yr" suppressHydrationWarning>{year}</span> NIRVAECO · Est. 2024
           </span>
           <span>Plastic-free · Plant-based · Compostable</span>
-          <a href="#home">Back to top ↑</a>
+          <div className="ft-legal">
+            <Link href="/privacy">Privacy Policy</Link>
+            <Link href="/terms">Terms &amp; Conditions</Link>
+          </div>
         </div>
       </div>
     </footer>

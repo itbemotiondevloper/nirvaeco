@@ -20,7 +20,7 @@ export function HeroSection() {
             </span>
           </h1>
           <p className="rv" style={{ "--d": ".18s" } as CSSProperties}>
-            Plastic-free food packaging pressed from sugarcane bagasse.
+            Plastic-free food packaging pressed from sugarcane bagasse, engineered to handle hot gravies, microwaves, and freezers before returning cleanly to the earth.
           </p>
           <div
             className="rv"

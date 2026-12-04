@@ -4,6 +4,11 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "NIRVAECO — Sustainable by nature, smart by design",
   description: "Plastic-free food packaging pressed from sugarcane bagasse.",
+  icons: {
+    icon: "/images/nirvaeco-faviconwhite.png",
+    shortcut: "/images/nirvaeco-faviconwhite.png",
+    apple: "/images/nirvaeco-faviconwhite.png",
+  },
 };
 
 export const viewport: Viewport = {

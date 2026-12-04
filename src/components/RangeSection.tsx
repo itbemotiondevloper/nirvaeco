@@ -1,7 +1,7 @@
 "use client";
 
 import type { MouseEvent } from "react";
-import { CONTACT_INFO, PRODUCTS } from "@/data/site";
+import { PRODUCTS } from "@/data/site";
 import { smoothScrollTo } from "@/lib/smoothScroll";
 
 export function RangeSection() {
@@ -46,13 +46,6 @@ export function RangeSection() {
                     <span>
                       {p.n} / 03 · {p.tag}
                     </span>
-                    <a
-                      className="enq"
-                      href={`mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(`Distributor enquiry — ${p.name}`)}`}
-                      data-i={p.name}
-                    >
-                      Enquire →
-                    </a>
                   </div>
                   <div className="pm">
                     <img src={p.img} alt={p.name} />

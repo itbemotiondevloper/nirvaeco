@@ -243,7 +243,7 @@ export const QUALITY_PROOFS: QualityProofItem[] = [
     lead: "Built for real",
     em: "hot & cold service.",
     description:
-      "High-pressure molded bagasse walls hold gravies, oils, and piping-hot meals from microwave to freezer without softening.",
+      "Holds gravies and oils from microwave to freezer without softening.",
     img: "/images/prod-3comp-cutout.webp",
     card: "/images/prod-3comp-card.webp",
     badge: "-20°C to 220°C",
@@ -259,7 +259,7 @@ export const QUALITY_PROOFS: QualityProofItem[] = [
     lead: "Pressed clean in",
     em: "Ankleshwar.",
     description:
-      "Every batch is thermoformed from hygienic plant pulp under BRC, ISO 9001, ISO 14001, and FDA-aligned food-contact controls.",
+      "Thermoformed under BRC, ISO 9001, ISO 14001, and FDA controls.",
     img: "/images/prod-plain-cutout.webp",
     card: "/images/prod-plain-card.webp",
     badge: "BRC · ISO · FDA",
@@ -275,7 +275,7 @@ export const QUALITY_PROOFS: QualityProofItem[] = [
     lead: "Seals tight for",
     em: "every delivery.",
     description:
-      "Engineered rim geometry and positive hinge locks keep takeaway meals and hot beverages secure from kitchen counter to doorstep.",
+      "Positive hinge locks keep meals secure from counter to doorstep.",
     img: "/images/prod-lids-cutout.webp",
     card: "/images/prod-lids-card.webp",
     badge: "80 mm · 90 mm · CL",

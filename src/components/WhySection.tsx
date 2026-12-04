@@ -115,12 +115,11 @@ export function WhySection() {
                       onClick={() => handleSelect(i)}
                     >
                       <div className="why-tab-head">
-                        <span className="mono">{item.num} · {item.tab}</span>
+                        <h3>
+                          {item.lead} <em>{item.em}</em>
+                        </h3>
                         <span className="why-arrow" aria-hidden="true">→</span>
                       </div>
-                      <h3>
-                        {item.lead} <em>{item.em}</em>
-                      </h3>
                       <p>{item.description}</p>
                     </button>
                   );

@@ -47,9 +47,11 @@ export function NirvaecoPage() {
         return;
       }
       const target = e.target as HTMLElement | null;
-      const anchor = target?.closest<HTMLAnchorElement>('a[href^="#"]');
+      const anchor = target?.closest<HTMLAnchorElement>('a[href^="#"], a[href^="/#"]');
       if (!anchor) return;
-      const hash = anchor.getAttribute("href");
+      const rawHref = anchor.getAttribute("href");
+      if (!rawHref) return;
+      const hash = rawHref.startsWith("/#") ? rawHref.slice(1) : rawHref;
       if (!hash || hash === "#") return;
       const el = document.getElementById(hash.slice(1));
       if (!el) return;

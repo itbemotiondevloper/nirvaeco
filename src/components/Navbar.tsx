@@ -7,7 +7,7 @@ export function Navbar() {
       <nav id="nav">
         <div className="wrap">
           <a href="#home">
-            <img src="/images/logo.webp" alt="NIRVAECO" />
+            <img src="/images/nirvaeco-transparent.png" alt="NIRVAECO" />
           </a>
           <ul>
             {NAV_LINKS.map((link) => (
