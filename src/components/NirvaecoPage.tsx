@@ -74,7 +74,7 @@ export function NirvaecoPage() {
 
     const tiltCleanups: Array<() => void> = [];
     document.querySelectorAll<HTMLElement>(".tilt").forEach((t) => {
-      const st = t.closest<HTMLElement>(".plate,.stage,.why-stage");
+      const st = t.closest<HTMLElement>(".plate,.stage,.why-stage,.ben-blueprint");
       if (!st) return;
       const onMove = (e: MouseEvent) => {
         const r = st.getBoundingClientRect();
